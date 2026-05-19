@@ -1,0 +1,182 @@
+{
+  "scan_info": {
+    "scan_datetime": "2026-05-11 09:32:15",
+    "root_path": "C:/공용서버/HR팀/",
+    "target_extensions": [".docx", ".xlsx", ".pdf", ".txt"],
+    "encoding": "UTF-8"
+  },
+  "files": [
+    {
+      "id": 1,
+      "file_name": "타운홀미팅 기획안.docx",
+      "name_only": "타운홀미팅 기획안",
+      "extension": ".docx",
+      "relative_dir": "2026/상반기/",
+      "full_path": "C:/공용서버/HR팀/2026/상반기/타운홀미팅 기획안.docx",
+      "size_bytes": 102400,
+      "modified_datetime": "2026-04-10 10:00:00"
+    },
+    {
+      "id": 2,
+      "file_name": "260420 타운홀미팅 운영안 v1.docx",
+      "name_only": "260420 타운홀미팅 운영안 v1",
+      "extension": ".docx",
+      "relative_dir": "2026/상반기/",
+      "full_path": "C:/공용서버/HR팀/2026/상반기/260420 타운홀미팅 운영안 v1.docx",
+      "size_bytes": 153600,
+      "modified_datetime": "2026-04-20 14:00:00"
+    },
+    {
+      "id": 3,
+      "file_name": "260504 타운홀미팅 운영안 v2.docx",
+      "name_only": "260504 타운홀미팅 운영안 v2",
+      "extension": ".docx",
+      "relative_dir": "2026/상반기/",
+      "full_path": "C:/공용서버/HR팀/2026/상반기/260504 타운홀미팅 운영안 v2.docx",
+      "size_bytes": 184320,
+      "modified_datetime": "2026-05-04 09:30:00"
+    },
+    {
+      "id": 4,
+      "file_name": "★260504 사장님 타운홀미팅 운영안 v2.docx",
+      "name_only": "★260504 사장님 타운홀미팅 운영안 v2",
+      "extension": ".docx",
+      "relative_dir": "2026/상반기/",
+      "full_path": "C:/공용서버/HR팀/2026/상반기/★260504 사장님 타운홀미팅 운영안 v2.docx",
+      "size_bytes": 204800,
+      "modified_datetime": "2026-05-10 14:32:11"
+    },
+    {
+      "id": 5,
+      "file_name": "250305 조직문화진단 기획.docx",
+      "name_only": "250305 조직문화진단 기획",
+      "extension": ".docx",
+      "relative_dir": "2025/상반기/",
+      "full_path": "C:/공용서버/HR팀/2025/상반기/250305 조직문화진단 기획.docx",
+      "size_bytes": 92160,
+      "modified_datetime": "2025-03-05 10:00:00"
+    },
+    {
+      "id": 6,
+      "file_name": "250310 조직문화진단 설문지 v1.xlsx",
+      "name_only": "250310 조직문화진단 설문지 v1",
+      "extension": ".xlsx",
+      "relative_dir": "2025/상반기/",
+      "full_path": "C:/공용서버/HR팀/2025/상반기/250310 조직문화진단 설문지 v1.xlsx",
+      "size_bytes": 307200,
+      "modified_datetime": "2025-03-10 11:00:00"
+    },
+    {
+      "id": 7,
+      "file_name": "★250320 조직문화진단 결과보고서.pdf",
+      "name_only": "★250320 조직문화진단 결과보고서",
+      "extension": ".pdf",
+      "relative_dir": "2025/상반기/",
+      "full_path": "C:/공용서버/HR팀/2025/상반기/★250320 조직문화진단 결과보고서.pdf",
+      "size_bytes": 1048576,
+      "modified_datetime": "2025-03-20 17:00:00"
+    },
+    {
+      "id": 8,
+      "file_name": "240312 조직문화진단 기획안.docx",
+      "name_only": "240312 조직문화진단 기획안",
+      "extension": ".docx",
+      "relative_dir": "2024/상반기/",
+      "full_path": "C:/공용서버/HR팀/2024/상반기/240312 조직문화진단 기획안.docx",
+      "size_bytes": 81920,
+      "modified_datetime": "2024-03-12 09:00:00"
+    },
+    {
+      "id": 9,
+      "file_name": "★240325 조직문화진단 결과보고서.pdf",
+      "name_only": "★240325 조직문화진단 결과보고서",
+      "extension": ".pdf",
+      "relative_dir": "2024/상반기/",
+      "full_path": "C:/공용서버/HR팀/2024/상반기/★240325 조직문화진단 결과보고서.pdf",
+      "size_bytes": 921600,
+      "modified_datetime": "2024-03-25 16:00:00"
+    },
+    {
+      "id": 10,
+      "file_name": "260115 신입사원 채용공고 v1.docx",
+      "name_only": "260115 신입사원 채용공고 v1",
+      "extension": ".docx",
+      "relative_dir": "2026/채용/",
+      "full_path": "C:/공용서버/HR팀/2026/채용/260115 신입사원 채용공고 v1.docx",
+      "size_bytes": 61440,
+      "modified_datetime": "2026-01-15 09:00:00"
+    },
+    {
+      "id": 11,
+      "file_name": "260120 신입사원 채용공고 v2.docx",
+      "name_only": "260120 신입사원 채용공고 v2",
+      "extension": ".docx",
+      "relative_dir": "2026/채용/",
+      "full_path": "C:/공용서버/HR팀/2026/채용/260120 신입사원 채용공고 v2.docx",
+      "size_bytes": 65536,
+      "modified_datetime": "2026-01-20 14:00:00"
+    },
+    {
+      "id": 12,
+      "file_name": "★260125 신입사원 채용공고 최종.docx",
+      "name_only": "★260125 신입사원 채용공고 최종",
+      "extension": ".docx",
+      "relative_dir": "2026/채용/",
+      "full_path": "C:/공용서버/HR팀/2026/채용/★260125 신입사원 채용공고 최종.docx",
+      "size_bytes": 71680,
+      "modified_datetime": "2026-01-25 16:30:00"
+    },
+    {
+      "id": 13,
+      "file_name": "260210 면접 평가표.xlsx",
+      "name_only": "260210 면접 평가표",
+      "extension": ".xlsx",
+      "relative_dir": "2026/채용/",
+      "full_path": "C:/공용서버/HR팀/2026/채용/260210 면접 평가표.xlsx",
+      "size_bytes": 40960,
+      "modified_datetime": "2026-02-10 10:00:00"
+    },
+    {
+      "id": 14,
+      "file_name": "250910 하반기 교육훈련 계획.docx",
+      "name_only": "250910 하반기 교육훈련 계획",
+      "extension": ".docx",
+      "relative_dir": "2025/하반기/",
+      "full_path": "C:/공용서버/HR팀/2025/하반기/250910 하반기 교육훈련 계획.docx",
+      "size_bytes": 131072,
+      "modified_datetime": "2025-09-10 10:00:00"
+    },
+    {
+      "id": 15,
+      "file_name": "★251010 하반기 교육훈련 계획 v3.docx",
+      "name_only": "★251010 하반기 교육훈련 계획 v3",
+      "extension": ".docx",
+      "relative_dir": "2025/하반기/",
+      "full_path": "C:/공용서버/HR팀/2025/하반기/★251010 하반기 교육훈련 계획 v3.docx",
+      "size_bytes": 1310720,
+      "modified_datetime": "2025-10-10 17:00:00"
+    },
+    {
+      "id": 16,
+      "file_name": "250601 성과평가 기준 안내.txt",
+      "name_only": "250601 성과평가 기준 안내",
+      "extension": ".txt",
+      "relative_dir": "2025/하반기/",
+      "full_path": "C:/공용서버/HR팀/2025/하반기/250601 성과평가 기준 안내.txt",
+      "size_bytes": 8192,
+      "modified_datetime": "2025-06-01 09:00:00"
+    },
+    {
+      "id": 17,
+      "file_name": "★251215 성과평가 결과 보고서 ed2.pdf",
+      "name_only": "★251215 성과평가 결과 보고서 ed2",
+      "extension": ".pdf",
+      "relative_dir": "2025/하반기/",
+      "full_path": "C:/공용서버/HR팀/2025/하반기/★251215 성과평가 결과 보고서 ed2.pdf",
+      "size_bytes": 2097152,
+      "modified_datetime": "2025-12-15 18:00:00"
+    }
+  ],
+  "total_count": 17,
+  "skipped_count": 42
+}
